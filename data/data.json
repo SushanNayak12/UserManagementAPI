@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Sushan Nayak",
+    "age": 24,
+    "email": "sushan@gmail.com",
+    "role": "admin",
+    "CurrentTime": "2026-01-13T17:18:31.570Z"
+  },
+  {
+    "id": 2,
+    "name": "Amit Sharma",
+    "age": 29,
+    "email": "amit.sharma@gmail.com",
+    "role": "user",
+    "CurrentTime": "2026-01-13T17:18:54.637Z"
+  },
+  {
+    "id": 3,
+    "name": "Ram",
+    "age": 22,
+    "email": "ram@gmail.com",
+    "role": "admin",
+    "CurrentTime": "2026-01-13T17:19:28.598Z"
+  },
+  {
+    "id": 4,
+    "name": "Rahul",
+    "age": 35,
+    "email": "rahul@gmail.com",
+    "role": "manager",
+    "CurrentTime": "2026-01-13T17:19:53.894Z"
+  },
+  {
+    "id": 5,
+    "name": "Sam",
+    "age": 27,
+    "email": "sam@gmail.com",
+    "role": "admin",
+    "CurrentTime": "2026-01-13T17:21:35.090Z"
+  },
+  {
+    "id": 6,
+    "name": "Virat",
+    "age": 42,
+    "email": "virat@gmail.com",
+    "role": "user",
+    "CurrentTime": "2026-01-13T17:22:19.526Z"
+  }
+]
